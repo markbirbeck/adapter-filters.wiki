@@ -9,7 +9,7 @@ The following filters are part of the Liquid spec, but not all are supported by 
 | ceil |
 | collection_img_url |
 | customer_login_link |
-| date | y |
+| [date](http://docs.shopify.com/themes/liquid-documentation/filters/additional-filters#date) | y | [date](Base#date) |
 | default |
 | default_errors |
 | default_pagination |
