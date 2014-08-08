@@ -4,9 +4,9 @@ Jekyll builds on the [[Liquid]] filters, and [adds a few of its own](http://jeky
 | ------ | ------------------- |
 | array_to_sentence_string |
 | cgi_escape | |
-| date_to_long_string | [date](Base#date) |
+| date_to_long_string | [strftime](Base#strftime) |
 | date_to_rfc822 |
-| date_to_string | [date](Base#date) |
+| date_to_string | [strftime](Base#strftime) |
 | date_to_xmlschema | |
 | group_by |
 | jsonify | |
