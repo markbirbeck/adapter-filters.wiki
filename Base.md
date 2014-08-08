@@ -4,9 +4,9 @@ The base filter functions are intended to be used by any filter library. They sh
 
 Replaces multiple whitespace characters with a single space.
 
-## date
+## strftime
 
-Formats dates using [`strftime`](https://www.npmjs.org/package/strftime) specifiers.
+Formats dates using [`strftime`](https://www.npmjs.org/package/strftime) specifiers. The first parameter is the desired format and the date is second, so that `bind()` can be used to easily create other functions.
 
 ## trim
 
