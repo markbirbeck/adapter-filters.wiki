@@ -60,7 +60,7 @@ The following filters are part of the Liquid spec, but not all are supported by 
 | slice |
 | sort | y |
 | split | y |
-| strip | | y |
+| strip | | [trim](Base#trim) |
 | strip_html | y |
 | strip_newlines | y |
 | stylesheet_tag | y |
