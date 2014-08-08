@@ -3,7 +3,7 @@ Octopress builds on the [[Jekyll]] filters, and [adds a few of its own](https://
 | Filter | provided by adapter |
 | ------ | ------------------- |
 | cdata_escape |
-| condense_spaces | [condensespaces](Base#condensespaces) |
+| condense_spaces | [condenseSpaces](Base#condensespaces) |
 | excerpt |
 | expand_urls | |
 | has_excerpt | |
