@@ -6,7 +6,7 @@ Replaces multiple whitespace characters with a single space.
 
 ## date
 
-Formats dates using `[strftime](https://www.npmjs.org/package/strftime)` specifiers.
+Formats dates using [`strftime`](https://www.npmjs.org/package/strftime) specifiers.
 
 ## trim
 
