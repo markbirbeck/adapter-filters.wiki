@@ -60,7 +60,7 @@ The following filters are part of the Liquid spec, but not all are supported by 
 | slice |
 | sort | y |
 | split | y |
-| strip | | [trim](Base#trim) |
+| [strip](http://docs.shopify.com/themes/liquid-documentation/filters/string-filters#strip) | | [trim](Base#trim) |
 | strip_html | y |
 | strip_newlines | y |
 | stylesheet_tag | y |
