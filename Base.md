@@ -4,6 +4,10 @@ The base filter functions are intended to be used by any filter library. They sh
 
 Replaces multiple whitespace characters with a single space.
 
+## extract
+
+Extracts part of a string using a regular expression. If there is no match then the initial input string is returned.
+
 ## strftime
 
 Formats dates using [`strftime`](https://www.npmjs.org/package/strftime) specifiers. The first parameter is the desired format and the date is second, so that `bind()` can be used to easily create other functions.
