@@ -9,7 +9,7 @@ Octopress builds on the [[Jekyll]] filters, and [adds a few of its own](https://
 | has_excerpt | |
 | raw_content |
 | shorthand_url |
-| strip_slash |
+| strip_slash | [extract](Base#extract) |
 | summary | |
 | titlecase | |
 | truncate |
