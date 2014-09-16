@@ -11,6 +11,6 @@ Octopress builds on the [[Jekyll]] filters, and [adds a few of its own](https://
 | shorthand_url | Returns a url without the protocol (http://). | [extract](Base#extract) |
 | strip_slash | Removes trailing forward slash from a string for easily appending url segments. | [extract](Base#extract) |
 | summary | | |
-| titlecase | | |
+| titlecase | Returns a title cased string based on John Gruber's title case http://daringfireball.net/2008/08/title_case_update | |
 | truncate | | |
 | truncatewords | | |
