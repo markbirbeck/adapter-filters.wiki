@@ -12,6 +12,10 @@ Extracts part of a string using a regular expression. If there is no match then 
 
 Formats dates using [`strftime`](https://www.npmjs.org/package/strftime) specifiers. The first parameter is the desired format and the date is second, so that `bind()` can be used to easily create other functions.
 
+## titlecase
+
+Returns a title cased string based on [John Gruber's title case](http://daringfireball.net/2008/08/title_case_update).
+
 ## trim
 
 Remove leading and trailing whitespace.
