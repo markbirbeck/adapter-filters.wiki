@@ -7,7 +7,7 @@ Octopress builds on the [[Jekyll]] filters, and [adds a few of its own](https://
 | excerpt | | |
 | expand_urls | | |
 | has_excerpt | | |
-| raw_content | | |
+| raw_content | Extracts raw content DIV from template, used for page description as `{{ content }}` contains complete sub-template code on main page level. | [extract](Base#extract) |
 | shorthand_url | Returns a url without the protocol (http://). | [extract](Base#extract) |
 | strip_slash | Removes trailing forward slash from a string for easily appending url segments. | [extract](Base#extract) |
 | summary | | |
