@@ -2,6 +2,7 @@ Octopress builds on the [[Jekyll]] filters, and [adds a few of its own](https://
 
 | Filter | Description | Provided by adapter |
 | ------ | ----------- | ------------------- |
+| category_link | Outputs a single category as an `<a>` link. | |
 | cdata_escape | | |
 | condense_spaces | Condenses multiple spaces and tabs into a single space. | [condenseSpaces](Base#condensespaces) |
 | excerpt | | |
