@@ -7,7 +7,7 @@ Octopress builds on the [[Jekyll]] filters, and [adds a few of its own](https://
 | cdata_escape | | |
 | condense_spaces | Condenses multiple spaces and tabs into a single space. | [condenseSpaces](Base#condensespaces) |
 | excerpt | | |
-| expand_urls | | |
+| expand_urls | Replaces relative urls with full urls. | [replace](Base#replace) |
 | has_excerpt | | |
 | raw_content | Extracts raw content DIV from template, used for page description as `{{ content }}` contains complete sub-template code on main page level. | [extract](Base#extract) |
 | shorthand_url | Returns a url without the protocol (http://). | [extract](Base#extract) |
