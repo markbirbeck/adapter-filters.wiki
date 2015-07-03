@@ -19,3 +19,7 @@ Returns a title cased string based on [John Gruber's title case](http://daringfi
 ## trim
 
 Remove leading and trailing whitespace.
+
+## xmlEscape
+
+Escapes text for use in XML.
