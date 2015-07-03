@@ -16,4 +16,4 @@ Jekyll builds on the [[Liquid]] filters, and [adds a few of its own](http://jeky
 | textilize | |
 | uri_escape |
 | where |
-| xml_escape |
+| xml_escape | [xmlEscape](Base#xmlEscape) |
