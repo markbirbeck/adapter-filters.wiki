@@ -2,7 +2,7 @@ The following filters are part of the Liquid spec, but not all are supported by 
 
 | Filter | tinyliquid | provided by adapter |
 | ------ | ---------- | ------------------- |
-| append | y |
+| append | y | [concat](Base#concat) |
 | asset_url |
 | camelcase |
 | capitalize | y |
